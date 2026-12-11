@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Bambu Studio and slicer backups
+*.3mf.bak
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Agent scratch
+.gitignored/
